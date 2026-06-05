@@ -1,0 +1,7 @@
+faster-whisper
+sounddevice
+numpy
+pyttsx3
+openwakeword
+pystray
+pillow

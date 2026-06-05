@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Whisper model cache
+~/.cache/huggingface/
+
+# Temp audio files
+*.wav
+*.mp3
+
+# Environment / secrets
+.env
+secrets.py
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
